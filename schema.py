@@ -19,6 +19,7 @@ class BookChapterSchema(Schema):
     month_and_year = fields.Str(required=True)  # Stores as "MM/YYYY" format
     doi = fields.Str(required=True)  # unique
 
+#changes in feature 1
 class ConferenceSchema(Schema):
     _id = fields.Str(missing=lambda: str(ObjectId()))  # unique
     author = fields.Nested(User)

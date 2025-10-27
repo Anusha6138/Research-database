@@ -37,6 +37,7 @@ def token_required(func):
         return func(*args, **kwargs)
     return decorated
 
+#changes in feature 1
 @app.route('/register', methods=['POST'])
 def register():
     data = request.get_json()
@@ -108,6 +109,7 @@ def accounts():
 collection1 = get_mongo_connection().BookChapterPublication
 schema1 = BookChapterSchema()
 
+#changes in feature 1
 @app.route('/api/book/count', methods=['GET'])
 def book_count():
     count = collection1.count_documents({})
