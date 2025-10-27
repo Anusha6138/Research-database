@@ -7,7 +7,8 @@ class User(Schema):
     email = fields.Str()
     password = fields.Str()
     role = fields.Str()
-
+    
+#commit B changes
 class BookChapterSchema(Schema):
     _id = fields.Str(missing=lambda: str(ObjectId()))  # unique
     author = fields.Nested(User)
@@ -19,6 +20,7 @@ class BookChapterSchema(Schema):
     month_and_year = fields.Str(required=True)  # Stores as "MM/YYYY" format
     doi = fields.Str(required=True)  # unique
 
+#changes in feature 1
 class ConferenceSchema(Schema):
     _id = fields.Str(missing=lambda: str(ObjectId()))  # unique
     author = fields.Nested(User)
