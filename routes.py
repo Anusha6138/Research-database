@@ -94,6 +94,7 @@ def login():
 
     return jsonify({"error": "Invalid email or password"}), 404
 
+#commit B: changes
 @app.route('/accounts', methods=['GET'])
 @jwt_required()
 def accounts():

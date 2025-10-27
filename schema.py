@@ -7,7 +7,8 @@ class User(Schema):
     email = fields.Str()
     password = fields.Str()
     role = fields.Str()
-
+    
+#commit B changes
 class BookChapterSchema(Schema):
     _id = fields.Str(missing=lambda: str(ObjectId()))  # unique
     author = fields.Nested(User)
